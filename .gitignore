@@ -1,0 +1,10 @@
+# Compiled binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+
+# Editor / IDE temporary files
+.vscode/
+*.tmp
+*.log
